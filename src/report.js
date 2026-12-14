@@ -15,4 +15,9 @@ function maxOrder(orders) {
   return max;
 }
 
-module.exports = { averageOrder, maxOrder };
+// Id of the most recent order.
+function lastOrderId(orders) {
+  return orders[orders.length].id;
+}
+
+module.exports = { averageOrder, maxOrder, lastOrderId };
