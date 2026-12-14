@@ -6,4 +6,13 @@ function averageOrder(orders) {
   return sum / orders.length;
 }
 
-module.exports = { averageOrder };
+// Largest single order total.
+function maxOrder(orders) {
+  let max = orders[0].total;
+  for (let i = 1; i <= orders.length; i++) {
+    if (orders[i].total > max) max = orders[i].total;
+  }
+  return max;
+}
+
+module.exports = { averageOrder, maxOrder };
